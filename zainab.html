@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Zainab ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: white;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.stage {
+  display: none;
+  min-height: 100vh;
+  padding: 35px 20px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.stage.active {
+  display: flex;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: scale(.96);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+#stage1 {
+  background: linear-gradient(135deg,#260013,#800b37,#e04b78);
+}
+
+#stage2 {
+  background: linear-gradient(135deg,#190c35,#662c91,#d36ca5);
+}
+
+#stage3 {
+  background: linear-gradient(135deg,#421d0b,#a64c28,#e6a45c);
+}
+
+#stage4 {
+  background: linear-gradient(135deg,#120d35,#243f80,#a45fc4);
+}
+
+#stage5 {
+  background: linear-gradient(135deg,#172c25,#286b52,#a5b96b);
+}
+
+#stage6 {
+  background: linear-gradient(135deg,#3a001c,#a40048,#ff9aaf);
+}
+
+.content {
+  max-width: 650px;
+  width: 100%;
+  padding: 35px 25px;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 28px;
+  background: rgba(255,255,255,.12);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 60px rgba(0,0,0,.3);
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: clamp(30px,7vw,48px);
+  margin-bottom: 20px;
+  color: #ffe5ed;
+  text-shadow: 0 0 15px #ff8bb4;
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #ffe5ed;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.9;
+  margin: 15px 0;
+}
+
+.emoji {
+  font-size: 48px;
+  margin: 15px;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  50% {transform: scale(1.2);}
+}
+
+button {
+  background: linear-gradient(45deg,#ffb6cb,#fff0f5);
+  color: #8b1644;
+  border: none;
+  border-radius: 40px;
+  padding: 15px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 15px 5px 0;
+  cursor: pointer;
+  box-shadow: 0 5px 25px rgba(255,180,210,.4);
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 5px 30px #ffb6cb;
+}
+
+.small {
+  font-size: 14px;
+  opacity: .85;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  animation: floatUp linear infinite;
+  pointer-events: none;
+  z-index: 1;
+  opacity: .8;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.divider {
+  width: 80%;
+  height: 1px;
+  background: rgba(255,255,255,.5);
+  margin: 22px auto;
+}
+
+.rose {
+  font-size: 30px;
+  letter-spacing: 8px;
+  margin: 15px;
+}
+
+.signature {
+  font-style: italic;
+  color: #ffe2ec;
+  margin-top: 25px;
+  font-size: 20px;
+}
+
+.counter {
+  font-size: 13px;
+  opacity: .7;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- STAGE 1 -->
+<section class="stage active" id="stage1">
+<div class="content">
+  <div class="rose">🌹 ✨ 🌹</div>
+  <div class="emoji">🥺❤️</div>
+
+  <h1>I'm Sorry, Zainab</h1>
+
+  <h2>My Cutie Zainab 💗</h2>
+
+  <p>
+    Babyyyy, I have something special for you.
+    First, I want to say that I am really sorry.
+  </p>
+
+  <p>
+    You remembered our special day and wished me
+    exactly at 12 AM. And I forgot to wish you.
+    I know that must have hurt you.
+  </p>
+
+  <p>
+    I never wanted to make you feel unimportant.
+    Please forgive your silly Zaim. 🥺
+  </p>
+
+  <div class="divider"></div>
+
+  <p><b>One date, two hearts, one beautiful story.</b></p>
+
+  <button onclick="nextStage(2)">
+    Open My Heart ❤️ →
+  </button>
+
+  <div class="counter">Stage 1 of 6</div>
+</div>
+</section>
+
+
+<!-- STAGE 2 -->
+<section class="stage" id="stage2">
+<div class="content">
+  <div class="rose">💜 🌸 💜</div>
+  <div class="emoji">🫂</div>
+
+  <h1>My Jaannnuuu</h1>
+
+  <p>
+    Jaaaannn, you know what?
+    I feel so lucky that I met you.
+  </p>
+
+  <p>
+    Talking to you makes my day better.
+    Your messages make me smile.
+    Even a small conversation with you
+    makes me feel so happy.
+  </p>
+
+  <p>
+    Bachaaw, you are not just a person
+    in my life. You are someone who makes
+    my ordinary days feel special.
+  </p>
+
+  <p>
+    I love your cute nature, your little talks,
+    your care and all those small things
+    that make you YOU. ❤️
+  </p>
+
+  <div class="divider"></div>
+
+  <h2>You're my favourite person. 💕</h2>
+
+  <button onclick="nextStage(3)">
+    Our Story 🌷 →
+  </button>
+
+  <div class="counter">Stage 2 of 6</div>
+</div>
+</section>
+
+
+<!-- STAGE 3 -->
+<section class="stage" id="stage3">
+<div class="content">
+  <div class="rose">🌹 🕯️ 🌹</div>
+  <div class="emoji">🥹💞</div>
+
+  <h1>28 December 2025</h1>
+
+  <h2>The Day We Met ❤️</h2>
+
+  <p>
+    Do you remember this date, cutie Zainab?
+  </p>
+
+  <p>
+    It was the day I met you.
+    Maybe I didn't know how beautiful
+    this journey would become,
+    but today I am so happy that
+    our paths crossed.
+  </p>
+
+  <p>
+    And today, 28 December 2026,
+    we have completed one beautiful year
+    since that special day.
+  </p>
+
+  <p>
+    I wish I could go back to that day
+    and tell myself that someone so special
+    is going to become a part of my life.
+  </p>
+
+  <div class="divider"></div>
+
+  <h2>One year of a beautiful beginning. 🥹</h2>
+
+  <button onclick="nextStage(4)">
+    Read My Feelings 💌 →
+  </button>
+
+  <div class="counter">Stage 3 of 6</div>
+</div>
+</section>
+
+
+<!-- STAGE 4 -->
+<section class="stage" id="stage4">
+<div class="content">
+  <div class="rose">💙 ✨ 💙</div>
+  <div class="emoji">😘</div>
+
+  <h1>Meraaa Kuchuu Puchuu</h1>
+
+  <p>
+    Babyyyy, I don't know how to explain
+    everything I feel for you.
+  </p>
+
+  <p>
+    Sometimes I just want to talk to you
+    for hours. Sometimes I just want
+    to make you laugh.
+  </p>
+
+  <p>
+    Sometimes I want to annoy you a little
+    and then say sorry with lots of love. 😂❤️
+  </p>
+
+  <p>
+    Jaaaannn, I feel very good with you.
+    I can share my thoughts, my happiness
+    and my silly moments with you.
+  </p>
+
+  <p>
+    You make me feel comfortable and happy.
+    I hope I can always bring the same
+    happiness into your life.
+  </p>
+
+  <div class="divider"></div>
+
+  <h2>I love you, my cutie Zainab! 💗</h2>
+
+  <button onclick="nextStage(5)">
+    My Promises to You 🤞 →
+  </button>
+
+  <div class="counter">Stage 4 of 6</div>
+</div>
+</section>
+
+
+<!-- STAGE 5 -->
+<section class="stage" id="stage5">
+<div class="content">
+  <div class="rose">🍃 🌹 🍃</div>
+  <div class="emoji">🤞❤️</div>
+
+  <h1>A Few Promises</h1>
+
+  <p>
+    My bachaaw, I cannot promise that
+    I will always be perfect.
+    But I can promise to keep trying.
+  </p>
+
+  <p>❤️ I will try to understand you.</p>
+
+  <p>❤️ I will respect your feelings.</p>
+
+  <p>❤️ I will listen when you need me.</p>
+
+  <p>❤️ I will never take your efforts for granted.</p>
+
+  <p>❤️ I will try to make you smile even on hard days.</p>
+
+  <p>
+    And most importantly, I will try to become
+    a better person for myself and for us.
+  </p>
+
+  <div class="divider"></div>
+
+  <h2>You deserve love, care and happiness. 🥺</h2>
+
+  <button onclick="nextStage(6)">
+    One Last Surprise 💝 →
+  </button>
+
+  <div class="counter">Stage 5 of 6</div>
+</div>
+</section>
+
+
+<!-- STAGE 6 -->
+<section class="stage" id="stage6">
+<div class="content">
+  <div class="rose">🌹💐🌹💐🌹</div>
+  <div class="emoji">💍❤️🥹</div>
+
+  <h1>Happy 1st Anniversary!</h1>
+
+  <h2>My Beautiful Zainab 💗</h2>
+
+  <p>
+    Happy anniversary, my jaaannnuuu!
+  </p>
+
+  <p>
+    Thank you for coming into my life.
+    Thank you for remembering our special day.
+    Thank you for your care, your love
+    and all the happiness you give me.
+  </p>
+
+  <p>
+    I am really sorry for forgetting
+    to wish you at midnight.
+    You deserved that little midnight smile
+    from me too.
+  </p>
+
+  <p>
+    Please forgive me, babyyyy.
+    I love you so much, meraaa kuchuu puchuu. 😭❤️
+  </p>
+
+  <div class="divider"></div>
+
+  <h1>Forever My Cutie 🌹</h1>
+
+  <p>
+    With lots of love,
+    hugs and kisses...
+  </p>
+
+  <div class="signature">
+    Yours lovingly,<br>
+    Zaim ❤️
+  </div>
+
+  <div class="rose">💗🌹💗</div>
+
+  <button onclick="celebrate()">
+    Send You A Million Hugs 🫂
+  </button>
+
+  <button onclick="nextStage(1)">
+    Read Again ❤️
+  </button>
+
+  <div class="counter">Stage 6 of 6 · Made with love</div>
+</div>
+</section>
+
+
+<script>
+let current = 1;
+
+function nextStage(number) {
+  document.getElementById("stage" + current)
+    .classList.remove("active");
+
+  current = number;
+
+  document.getElementById("stage" + current)
+    .classList.add("active");
+
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+
+  const symbols = ["❤️","💕","💗","🌹","✨","💖"];
+  heart.innerHTML =
+    symbols[Math.floor(Math.random() * symbols.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration =
+    (4 + Math.random() * 5) + "s";
+
+  heart.style.fontSize =
+    (15 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 9000);
+}
+
+setInterval(createHeart, 450);
+
+function celebrate() {
+  for (let i = 0; i < 40; i++) {
+    setTimeout(createHeart, i * 80);
+  }
+
+  alert(
+    "A big hug for my cutie Zainab! ❤️🥹\n\n" +
+    "I love you so much!\n\n" +
+    "From your Zaim 💗"
+  );
+}
+</script>
+
+</body>
+</html>
